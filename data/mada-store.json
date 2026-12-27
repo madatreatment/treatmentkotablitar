@@ -1,0 +1,253 @@
+{
+  "adminAuth": {
+    "passwordHash": null,
+    "salt": null,
+    "claimedAt": null
+  },
+  "deliverySettings": {
+    "businessName": "MADA TREATMENT",
+    "tagline": "Your Beauty, Our Care",
+    "hubPreset": "nglegok",
+    "originName": "MADA TREATMENT — Hub Nglegok",
+    "originAddress": "Area Kecamatan Nglegok, Kab. Blitar, Jawa Timur",
+    "originLat": -8.0279,
+    "originLng": 112.1997,
+    "maxDistanceKm": 10,
+    "tiers": [
+      {
+        "id": "tier-1",
+        "minKm": 0,
+        "maxKm": 3,
+        "fee": 0,
+        "label": "0 – 3 km (Gratis)"
+      },
+      {
+        "id": "tier-2",
+        "minKm": 3.01,
+        "maxKm": 5,
+        "fee": 5000,
+        "label": "> 3 – 5 km"
+      },
+      {
+        "id": "tier-3",
+        "minKm": 5.01,
+        "maxKm": 10,
+        "fee": 10000,
+        "label": "> 5 – 10 km"
+      }
+    ],
+    "discountAppliesTo": "treatment",
+    "whatsappNglegok": "085649779534",
+    "whatsappTalun": "085645522317",
+    "instagramHandle": "@mada_treatment",
+    "operatingHours": "09.00 – 19.00 WIB (Dengan Reservasi)",
+    "isDemoConfig": false,
+    "serviceAreas": [
+      "Blitar dan sekitarnya"
+    ]
+  },
+  "treatments": [
+    {
+      "id": "trt-paket-vshape",
+      "name": "Paket Treatment V Shape",
+      "slug": "paket-v-shape",
+      "category": "package",
+      "shortDesc": "Harga promo Rp75.000 (dari Rp100.000) sudah mencakup V Shape Treatment & perawatan wajah lengkap.",
+      "description": "Paket hemat perawatan wajah lengkap yang sudah mencakup V Shape Treatment untuk membantu wajah terasa lebih rileks, segar, dan terawat. Cocok untuk kunjungan homecare area Blitar dan sekitarnya.",
+      "benefits": [
+        "Sudah termasuk V Shape Treatment",
+        "Hemat Rp25.000 dari harga normal Rp100.000",
+        "Tersedia untuk layanan homecare"
+      ],
+      "includes": [
+        "Double Cleansing",
+        "Peeling Lembut",
+        "Totok Wajah",
+        "Masker Wajah",
+        "V Shape Treatment"
+      ],
+      "price": 75000,
+      "originalPrice": 100000,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/treatment_vshape_sculpt_1798099509913.jpg",
+      "isPromo": true,
+      "promoLabel": "Promo Spesial · Hemat 25%",
+      "isDemoPrice": false,
+      "isActive": true,
+      "sortOrder": 1,
+      "featured": true
+    },
+    {
+      "id": "trt-paket-massage-kepala",
+      "name": "Paket Treatment & Massage Kepala",
+      "slug": "paket-massage-kepala",
+      "category": "package",
+      "shortDesc": "Harga promo Rp100.000 (dari Rp125.000) mencakup rangkaian wajah lengkap dan Massage Kepala (MHCA).",
+      "description": "Kombinasi perawatan wajah menyeluruh dengan sesi relaksasi Massage Kepala menggunakan perangkat MHCA. Membantu meredakan rasa pegal ringan di kepala serta tengkuk sekaligus menyegarkan kulit wajah.",
+      "benefits": [
+        "Sudah termasuk Massage Kepala (MHCA)",
+        "Hemat Rp25.000 dari harga normal Rp125.000",
+        "Relaksasi dari wajah hingga kepala di rumah"
+      ],
+      "includes": [
+        "Double Cleansing",
+        "Masker Spirulina",
+        "Peeling Lembut",
+        "Totok Wajah",
+        "Anti Aging Care",
+        "V Shape Treatment",
+        "Massage Kepala (MHCA)"
+      ],
+      "price": 100000,
+      "originalPrice": 125000,
+      "durationMinutes": 90,
+      "imageUrl": "/src/assets/images/treatment_massage_kepala_1798099511496.jpg",
+      "isPromo": true,
+      "promoLabel": "Hemat Rp25.000 · Massage Kepala",
+      "isDemoPrice": false,
+      "isActive": true,
+      "sortOrder": 2,
+      "featured": true
+    },
+    {
+      "id": "trt-paket-nail-art",
+      "name": "Paket Treatment & Nail Art",
+      "slug": "paket-treatment-nail-art",
+      "category": "package",
+      "shortDesc": "Harga promo Rp150.000 (dari Rp200.000) mencakup perawatan wajah dan layanan Nail Art cantik.",
+      "description": "Paket lengkap kecantikan dari wajah hingga kuku. Dapatkan rangkaian perawatan wajah relaksasi sekaligus Nail Art custom (gel manicure atau pedicure sesuai pilihan desain) dalam satu sesi hemat.",
+      "benefits": [
+        "Mencakup treatment wajah dan Nail Art sekaligus",
+        "Hemat Rp50.000 dari harga normal Rp200.000",
+        "Tersedia berbagai pilihan desain floral, pearl, hingga custom"
+      ],
+      "includes": [
+        "Rangkaian Treatment Wajah Pilihan",
+        "Totok Wajah & Masker",
+        "V Shape Treatment",
+        "Nail Art Custom (Gel Manicure / Pedicure)"
+      ],
+      "price": 150000,
+      "originalPrice": 200000,
+      "durationMinutes": 120,
+      "imageUrl": "/assets/aistudio/WhatsApp_Image_2026-12-26_at_14.40.21_b186ec8d.jpeg",
+      "isPromo": true,
+      "promoLabel": "Paket Lengkap · Hemat 50K",
+      "isDemoPrice": false,
+      "isActive": true,
+      "sortOrder": 3,
+      "featured": true
+    },
+    {
+      "id": "trt-soft-opening",
+      "name": "Paket Soft Opening",
+      "slug": "paket-soft-opening",
+      "category": "promo",
+      "shortDesc": "Rangkaian lengkap 5 tahap perawatan wajah dengan harga spesial Soft Opening.",
+      "description": "Penawaran khusus pembukaan MADA TREATMENT bagi pelanggan baru maupun homecare. Menggabungkan teknik relaksasi wajah dan perawatan kulit lembut untuk memberikan rasa segar serta nyaman. Berlaku dengan konfirmasi jadwal terlebih dahulu (S&K berlaku).",
+      "benefits": [
+        "Membantu menyegarkan dan merilekskan kulit wajah",
+        "Rangkaian terpadu dari pembersihan hingga masker wajah",
+        "Tersedia untuk layanan kunjungan homecare"
+      ],
+      "includes": [
+        "Totok Wajah",
+        "Masker Wajah",
+        "Double Chin Treatment",
+        "V Shape Treatment",
+        "Anti Aging & Perawatan Garis Halus"
+      ],
+      "price": 50000,
+      "originalPrice": 100000,
+      "durationMinutes": 60,
+      "imageUrl": "/src/assets/images/treatment_totok_wajah_1798099509210.jpg",
+      "isPromo": false,
+      "promoLabel": "Soft Opening · Hemat 50%",
+      "isDemoPrice": false,
+      "isActive": false,
+      "sortOrder": 4,
+      "featured": false
+    },
+    {
+      "id": "trt-vshape",
+      "name": "V Shape Treatment",
+      "slug": "v-shape-treatment",
+      "category": "single",
+      "shortDesc": "Perawatan kontur dan pijat rahang lembut agar area dagu tampak lebih segar dan terdefinisi sementara.",
+      "description": "Kombinasi pijatan terarah dan perangkat kecantikan untuk membantu merilekskan area pipi serta garis rahang, memberikan kesan kontur wajah yang lebih segar dan terawat.",
+      "benefits": [
+        "Membantu merilekskan ketegangan area rahang dan pipi",
+        "Memberikan kesan kontur wajah lebih segar dan rapi sementara",
+        "Dapat dipadukan dengan Totok Wajah & Masker"
+      ],
+      "price": 55000,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/treatment_vshape_sculpt_1798099509913.jpg",
+      "isPromo": false,
+      "isDemoPrice": false,
+      "isActive": true,
+      "sortOrder": 5,
+      "featured": false
+    },
+    {
+      "id": "trt-anti-aging",
+      "name": "Anti Aging Treatment",
+      "slug": "anti-aging-treatment",
+      "category": "single",
+      "shortDesc": "Perawatan hidrasi dan elastisitas kulit untuk menjaga wajah terasa kenyal serta lembut.",
+      "description": "Rangkaian nutrisi wajah dan pijatan lembut yang difokuskan pada hidrasi serta kenyamanan kulit dewasa. Membantu menyamarkan tampilan kusam dan memberikan kesan kulit yang lebih lembap dan terawat.",
+      "benefits": [
+        "Menjaga kelembapan dan kelembutan kulit wajah",
+        "Memberikan kesan wajah yang lebih kenyal dan segar",
+        "Nyaman dinikmati sebagai perawatan rutin berkala"
+      ],
+      "price": 50000,
+      "durationMinutes": 35,
+      "imageUrl": "/src/assets/images/treatment_vshape_sculpt_1798099509913.jpg",
+      "isPromo": false,
+      "isDemoPrice": false,
+      "isActive": true,
+      "sortOrder": 6,
+      "featured": false
+    }
+  ],
+  "customers": [],
+  "referrals": [
+    {
+      "id": "prom-ilzam",
+      "name": "Ilzam",
+      "whatsapp": "085600000001",
+      "code": "ILZAM",
+      "discountAmount": 5000,
+      "isActive": true,
+      "visitCount": 0,
+      "codeUseCount": 0,
+      "bookingCount": 0,
+      "totalRevenue": 0,
+      "createdAt": "2026-12-24T08:13:03.354Z"
+    },
+    {
+      "id": "prom-ngilma",
+      "name": "Ngilma",
+      "whatsapp": "085600000002",
+      "code": "NGILMA",
+      "discountAmount": 5000,
+      "isActive": true,
+      "visitCount": 0,
+      "codeUseCount": 0,
+      "bookingCount": 0,
+      "totalRevenue": 0,
+      "createdAt": "2026-12-24T08:13:03.354Z"
+    }
+  ],
+  "referralUsages": [],
+  "bookings": [],
+  "bookingSeq": 1000,
+  "migrations": [
+    "2026-12-26-packages-nail-art",
+    "2026-12-26-area-blitar",
+    "2026-12-26-min-price-50k-home-75k",
+    "2026-12-26-final-no-demo",
+    "2026-12-27-remove-low-budget-and-lock-wa"
+  ]
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FFF0E3;
+  --color-cream-soft: #FFF8F1;
+  --color-cream-deep: #F4E1D1;
+  --color-brown: #4B2B1E;
+  --color-brown-muted: #765546;
+  --color-brown-light: #9A7B6D;
+  --color-peach: #DDA878;
+  --color-peach-soft: #F2D6BC;
+  --color-terracotta: #B6382B;
+  --color-terracotta-dark: #962C21;
+  --color-gold: #D8B84E;
+  --color-gold-line: #E3CE93;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-terracotta);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-fade-in {
+  animation: madaFadeIn 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes madaFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gold-hairline {
+  border-color: color-mix(in srgb, var(--color-gold) 45%, transparent);
+}
+
+.brown-hairline {
+  border-color: color-mix(in srgb, var(--color-brown) 12%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .editorial-fade-in {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MADA TREATMENT",
+  "description": "Luxury natural beauty treatment and homecare booking platform with live route distance calculation, referral tracking, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
