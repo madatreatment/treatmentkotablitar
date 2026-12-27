@@ -1397,8 +1397,26 @@ async function startServer() {
   // Frontend middleware / static production serving
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: { middlewareMode: true, hmr: false, ws: false },
       appType: 'spa',
+    });
+    app.get('/@vite/client', async (_req, res, next) => {
+      try {
+        const result = await vite.transformRequest('/@vite/client');
+        if (!result) {
+          next();
+          return;
+        }
+        // Keep Vite's real client exports (updateStyle/removeStyle/ErrorOverlay/createHotContext)
+        // while skipping the disabled HMR WebSocket handshake that logs errors in proxied previews.
+        const patched = result.code.replace(
+          'await wsTransport.connect(handlers);',
+          'return;'
+        );
+        res.type('application/javascript').send(patched);
+      } catch {
+        next();
+      }
     });
     app.use(vite.middlewares);
   } else {
