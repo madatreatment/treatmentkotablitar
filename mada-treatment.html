@@ -2350,6 +2350,10 @@
       padding: calc(var(--spacing) * 12);
     }
 
+    .sm\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
+
     .sm\:px-8 {
       padding-inline: calc(var(--spacing) * 8);
     }
@@ -2518,6 +2522,10 @@
       align-items: flex-end;
     }
 
+    .lg\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
+
     .lg\:gap-12 {
       gap: calc(var(--spacing) * 12);
     }
@@ -2534,6 +2542,10 @@
     .lg\:border-b-0 {
       border-bottom-style: var(--tw-border-style);
       border-bottom-width: 0;
+    }
+
+    .lg\:px-8 {
+      padding-inline: calc(var(--spacing) * 8);
     }
 
     .lg\:py-16 {
@@ -2558,6 +2570,12 @@
 
     .lg\:pb-24 {
       padding-bottom: calc(var(--spacing) * 24);
+    }
+  }
+
+  @media (min-width: 80rem) {
+    .xl\:gap-7 {
+      gap: calc(var(--spacing) * 7);
     }
   }
 }
@@ -16026,7 +16044,7 @@ function Navbar({ currentPage, onNavigate, selectedCount }) {
 	return /* @__PURE__ */ import_jsx_runtime.jsxs("header", {
 		className: "sticky top-0 z-40 bg-[#FFF0E3]/95 backdrop-blur-md border-b border-[#D8B84E]/35",
 		children: [/* @__PURE__ */ import_jsx_runtime.jsxs("div", {
-			className: "max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8",
+			className: "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 lg:gap-8",
 			children: [
 				/* @__PURE__ */ import_jsx_runtime.jsx("button", {
 					type: "button",
@@ -16036,7 +16054,7 @@ function Navbar({ currentPage, onNavigate, selectedCount }) {
 					children: /* @__PURE__ */ import_jsx_runtime.jsx(BrandMark, {})
 				}),
 				/* @__PURE__ */ import_jsx_runtime.jsx("nav", {
-					className: "hidden md:flex items-center gap-7",
+					className: "hidden lg:flex items-center gap-6 xl:gap-7",
 					"aria-label": "Navigasi utama",
 					children: NAV_ITEMS.map((item) => {
 						const active = currentPage === item.id;
@@ -16061,7 +16079,7 @@ function Navbar({ currentPage, onNavigate, selectedCount }) {
 					}), /* @__PURE__ */ import_jsx_runtime.jsx("button", {
 						type: "button",
 						onClick: () => setMobileOpen((prev) => !prev),
-						className: "md:hidden inline-flex items-center justify-center w-10 h-10 text-[#4B2B1E] hover:bg-[#F4E1D1] rounded-full transition-colors cursor-pointer",
+						className: "lg:hidden inline-flex items-center justify-center w-10 h-10 text-[#4B2B1E] hover:bg-[#F4E1D1] rounded-full transition-colors cursor-pointer",
 						"aria-label": mobileOpen ? "Tutup menu" : "Buka menu",
 						"aria-expanded": mobileOpen,
 						children: mobileOpen ? /* @__PURE__ */ import_jsx_runtime.jsx(X, { className: "w-5 h-5" }) : /* @__PURE__ */ import_jsx_runtime.jsx(Menu, { className: "w-5 h-5" })
@@ -16069,7 +16087,7 @@ function Navbar({ currentPage, onNavigate, selectedCount }) {
 				})
 			]
 		}), mobileOpen && /* @__PURE__ */ import_jsx_runtime.jsx("div", {
-			className: "md:hidden border-t border-[#D8B84E]/30 bg-[#FFF8F1] px-6 py-5 editorial-fade-in",
+			className: "lg:hidden border-t border-[#D8B84E]/30 bg-[#FFF8F1] px-6 py-5 editorial-fade-in",
 			children: /* @__PURE__ */ import_jsx_runtime.jsxs("nav", {
 				className: "flex flex-col gap-1",
 				"aria-label": "Navigasi mobile",

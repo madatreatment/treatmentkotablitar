@@ -30,8 +30,6 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build single-file static site
         run: npm run build && node scripts/build-single-html.mjs --out dist/index.html
-        env:
-          VITE_GOOGLE_MAPS_API_KEY: ${{ secrets.VITE_GOOGLE_MAPS_API_KEY }}
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

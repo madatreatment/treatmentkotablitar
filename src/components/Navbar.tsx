@@ -28,7 +28,7 @@ export function Navbar({ currentPage, onNavigate, selectedCount }: NavbarProps) 
 
   return (
     <header className="sticky top-0 z-40 bg-[#FFF0E3]/95 backdrop-blur-md border-b border-[#D8B84E]/35">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 lg:gap-8">
         {/* Zone 1: Single-line Brand Wordmark */}
         <button
           type="button"
@@ -40,7 +40,7 @@ export function Navbar({ currentPage, onNavigate, selectedCount }: NavbarProps) 
         </button>
 
         {/* Zone 2: 5 concise single-line text nav links */}
-        <nav className="hidden md:flex items-center gap-7" aria-label="Navigasi utama">
+        <nav className="hidden lg:flex items-center gap-6 xl:gap-7" aria-label="Navigasi utama">
           {NAV_ITEMS.map((item) => {
             const active = currentPage === item.id;
             return (
@@ -83,7 +83,7 @@ export function Navbar({ currentPage, onNavigate, selectedCount }: NavbarProps) 
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="md:hidden inline-flex items-center justify-center w-10 h-10 text-[#4B2B1E] hover:bg-[#F4E1D1] rounded-full transition-colors cursor-pointer"
+            className="lg:hidden inline-flex items-center justify-center w-10 h-10 text-[#4B2B1E] hover:bg-[#F4E1D1] rounded-full transition-colors cursor-pointer"
             aria-label={mobileOpen ? 'Tutup menu' : 'Buka menu'}
             aria-expanded={mobileOpen}
           >
@@ -94,7 +94,7 @@ export function Navbar({ currentPage, onNavigate, selectedCount }: NavbarProps) 
 
       {/* Mobile navigation drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-[#D8B84E]/30 bg-[#FFF8F1] px-6 py-5 editorial-fade-in">
+        <div className="lg:hidden border-t border-[#D8B84E]/30 bg-[#FFF8F1] px-6 py-5 editorial-fade-in">
           <nav className="flex flex-col gap-1" aria-label="Navigasi mobile">
             {NAV_ITEMS.map((item) => {
               const active = currentPage === item.id;
